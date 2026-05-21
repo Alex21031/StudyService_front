@@ -1,5 +1,6 @@
 import 'dart:ui';
 import 'package:flutter/material.dart';
+
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:flex_color_picker/flex_color_picker.dart';
@@ -467,3 +468,4 @@ class _TechHomePageState extends State<TechHomePage> {
     );
   }
 }
+
